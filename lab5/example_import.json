@@ -1,0 +1,16 @@
+[
+  {
+    "id": 101,
+    "date": "2026-12-01",
+    "amount_in_kopecks": 12550,
+    "category": "food",
+    "description": "Продукти"
+  },
+  {
+    "id": 102,
+    "date": "2026-12-03",
+    "amount_in_kopecks": 3200,
+    "category": "transport",
+    "description": "Проїзд"
+  }
+]
